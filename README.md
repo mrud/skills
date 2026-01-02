@@ -9,7 +9,7 @@ Add to `~/.pi/agent/settings.json`:
 ```json
 {
   "skills": {
-    "customDirectories": ["~/skills"]
+    "customDirectories": ["~/.local/share/skills"]
   }
 }
 ```
@@ -17,8 +17,7 @@ Add to `~/.pi/agent/settings.json`:
 Then clone:
 
 ```bash
-cd ~
-git clone https://github.com/mrud/skills.git
+git clone https://github.com/mrud/skills.git ~/.local/share/skills
 ```
 
 ## Available Skills
@@ -26,6 +25,8 @@ git clone https://github.com/mrud/skills.git
 | Skill | Description |
 |-------|-------------|
 | [zrok](zrok/) | Share local services via secure tunnels |
+| [oracle](oracle/) | Long-running AI queries (run in tmux) |
+| [taskwarrior](taskwarrior/) | Task tracking with UUIDs |
 
 ## Usage
 
